@@ -1,0 +1,351 @@
+
+/* ===== GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* 🚀 Evita scroll horizontal */
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+  background: #111;
+  color: #fff;
+  position: relative;
+}
+
+a { text-decoration: none; }
+
+/* ===== HEADER ===== */
+header {
+  position: relative;
+  background-image: url('../imagen/perfil2.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+  width: 100%;
+  min-height: 100vh; /* Cambiado de height a min-height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.6);
+}
+
+/* Logo y nombre en header */
+.logo-header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  z-index: 2;
+}
+.logo-header img {
+  width: 60px;
+  height: 60px;
+  margin-right: 10px;
+  object-fit: cover; /* Asegura que la imagen no se distorsione */
+}
+.logo-header span {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #f5d76e;
+}
+
+/* Hero content */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  padding: 0 20px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+}
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  color: #f5d76e;
+  word-wrap: break-word; /* Evita desbordamiento de texto */
+}
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+}
+.hero-content .btn {
+  display: inline-block;
+  background: #f5d76e;
+  color: #000;
+  padding: 15px 35px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+.hero-content .btn:hover { background: #fff; }
+
+/* ===== SECCIONES ===== */
+section {
+  padding: 40px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+}
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #f5d76e;
+  word-wrap: break-word; /* Evita desbordamiento de texto */
+}
+
+/* ===== BENEFICIOS ===== */
+.beneficios {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+.beneficios .item {
+  background: #111;
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1 1 280px;
+  max-width: 100%;
+  text-align: center;
+}
+.beneficios .item i {
+  font-size: 30px;
+  color: #f1c40f;
+  margin-bottom: 10px;
+}
+
+/* ===== SERVICIOS ===== */
+.servicios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+}
+.card {
+  background: #222;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+.card:hover { transform: translateY(-5px); }
+
+/* ===== PROMO ===== */
+.promo {
+  background: #222;
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+  margin: 20px auto;
+  border-radius: 10px;
+  max-width: 900px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+.promo h2 { color: #f1c40f; }
+
+/* ===== GALERÍA ===== */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+}
+.galeria img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 10px;
+  max-width: 100%; /* Asegura que no sobrepase el ancho */
+}
+
+/* ===== TESTIMONIOS ===== */
+.testimonios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  text-align: center;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+}
+.testimonio {
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+.estrellas { color: gold; margin: 10px 0; }
+
+/* ===== HORARIOS ===== */
+.horarios {
+  text-align: center;
+  color: #fff;
+  margin: 40px auto;
+  max-width: 700px;
+  padding: 20px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+.horarios h2 { font-size: 28px; color: #f5d76e; margin-bottom: 15px; }
+.horarios p { font-size: 16px; margin-bottom: 20px; }
+.tabla-horarios {
+  display: inline-block;
+  background: #222;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  text-align: left;
+  max-width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+.tabla-horarios div { margin: 8px 0; font-size: 16px; }
+.tabla-horarios span { font-weight: bold; color: #f5d76e; }
+.mensaje-extra { margin-top: 20px; font-style: italic; color: #ccc; }
+
+/* ===== UBICACIÓN ===== */
+.ubicacion {
+  text-align: center;
+  color: #fff;
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+.ubicacion h2 { font-size: 28px; color: #f5d76e; margin-bottom: 15px; }
+.ubicacion p { font-size: 16px; margin-bottom: 20px; }
+.mapa {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  width: 100%; /* Asegura que no sobrepase el ancho */
+}
+iframe { width: 100%; height: 300px; border: none; border-radius: 10px; }
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  color: #777;
+  width: 100%; /* Asegura que no sobrepase el ancho */
+  box-sizing: border-box;
+}
+footer .logo-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+footer .logo-footer img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  object-fit: cover; /* Asegura que la imagen no se distorsione */
+}
+footer .logo-footer span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f5d76e;
+}
+footer a {
+  margin: 0 10px;
+  color: #f5d76e;
+  font-size: 1.8rem;
+  transition: 0.3s;
+}
+footer a:hover { color: #fff; }
+
+/* ===== BOTÓN WHATSAPP ===== */
+.whatsapp-float {
+  position: fixed;
+  width: 60px; height: 60px;
+  bottom: 20px; right: 20px;
+  background: #25D366; color: white;
+  border-radius: 50%; text-align: center;
+  font-size: 30px; line-height: 60px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 100;
+}
+
+/* ===== MEDIA QUERIES ===== */
+@media (max-width: 1024px) {
+  .hero-content h1 { font-size: 3.5rem; }
+  .hero-content p { font-size: 1.3rem; }
+}
+
+@media (max-width: 768px) {
+  header { min-height: 70vh; background-attachment: scroll; }
+  .logo-header {
+    position: relative;
+    top: 0; left: 0;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  .logo-header img { width: 50px; height: 50px; }
+  .logo-header span { font-size: 1.5rem; }
+  .hero-content h1 { font-size: 3rem; }
+  .hero-content p { font-size: 1.2rem; }
+  section { padding: 30px 15px; }
+  h2 { font-size: 2rem; margin-bottom: 15px; }
+  .promo { margin: 15px auto; padding: 20px; }
+  .tabla-horarios { padding: 15px 20px; }
+}
+
+@media (max-width: 480px) {
+  header { min-height: 60vh; padding: 40px 20px; background-attachment: scroll; }
+  .hero-content h1 { font-size: 2.2rem; }
+  .hero-content p { font-size: 1rem; }
+  .hero-content .btn { padding: 12px 25px; font-size: 1rem; }
+  .beneficios .item, .card, .galeria img, .testimonio { width: 100%; margin-bottom: 20px; }
+  .servicios, .galeria, .testimonios { grid-template-columns: 1fr; }
+  .tabla-horarios { width: 100%; padding: 15px; }
+  .ubicacion iframe { height: 250px; }
+  h2 { font-size: 1.6rem; }
+  p { font-size: 0.9rem; }
+  .whatsapp-float { width: 50px; height: 50px; font-size: 24px; line-height: 50px; bottom: 15px; right: 15px; }
+  .logo-header span { font-size: 1.2rem; }
+  footer .logo-footer span { font-size: 1.2rem; }
+}
+
+/* Corrección específica para el scroll doble */
+body::-webkit-scrollbar {
+  width: 8px;
+}
+
+body::-webkit-scrollbar-track {
+  background: #111;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: #f5d76e;
+  border-radius: 4px;
+}
+
+/* Asegurar que todos los elementos tengan máximo 100% de ancho */
+img, video, iframe, object, embed {
+  max-width: 100%;
+}
